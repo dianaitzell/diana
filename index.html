@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+
+<html lang="en" class="js"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diana Tapia — Product, AI &amp; Software Engineering Portfolio</title>
+  <meta name="description" content="Diana Tapia — Georgia Tech computer science student working where people, products, and technology meet. Product management, AI engineering, and research projects.">
+  <meta name="theme-color" content="#fbf4e8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3l3.6 8.2 8.9.8-6.7 5.9 2 8.7L16 22l-7.8 4.6 2-8.7L3.5 12l8.9-.8z' fill='%23f2c14e' stroke='%233a2618' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="fonts.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <!-- Reusable hand-drawn doodles -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="star" viewBox="0 0 40 40">
+        <path d="M20.4 3.5c1.6 4.9 3 9.6 4.6 12.6 4.1.3 8.6.4 11.6 1.1-3.3 2.6-6.8 5.1-9.5 7.6 1 4 2.4 8.4 3 11.4-3.5-2.3-6.8-4.8-9.9-6.7-3.1 2.1-6.9 4.6-10.2 6.6 1.1-3.9 2.3-7.7 3.2-11.3C10.4 22.3 6.8 19.7 3.6 17.3c3.9-.6 8.1-.9 12-1.1 1.4-3.9 3.2-8.4 4.8-12.7z" fill="currentColor" stroke="#3a2618" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path>
+      </symbol>
+      <symbol id="sparkle" viewBox="0 0 40 40">
+        <path d="M20 4c.8 7.4 3.6 12.8 16 16-12.4 3.2-15.2 8.6-16 16-.8-7.4-3.6-12.8-16-16 12.4-3.2 15.2-8.6 16-16z" fill="currentColor" stroke="#3a2618" stroke-width="1.6" stroke-linejoin="round"></path>
+      </symbol>
+      <symbol id="arrow-curve" viewBox="0 0 120 80">
+        <path d="M6 10c22-6 52 0 70 18 10 10 16 22 18 38" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"></path>
+        <path d="M82 56l12 12 10-15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+      </symbol>
+      <symbol id="squiggle" viewBox="0 0 200 16">
+        <path d="M2 10c12-8 22 6 34-1s22-7 34 0 22 7 34 0 22-7 34 0 22 7 34 0 16-6 26-2" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+      </symbol>
+      <symbol id="heart" viewBox="0 0 32 32">
+        <path d="M16 27.5C8.7 22.3 3.8 17.9 4.3 11.6 4.7 7.2 9.6 4.4 13.4 7c1.2.8 2 1.9 2.6 3 .6-1.1 1.5-2.2 2.7-3 3.8-2.5 8.7.3 9 4.7.5 6.3-4.4 10.6-11.7 15.8z" fill="currentColor" stroke="#3a2618" stroke-width="1.6" stroke-linejoin="round"></path>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav" id="top">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Diana Tapia, back to top">
+        <svg class="brand-star" aria-hidden="true"><use href="#star"></use></svg>
+        <span>Diana Tapia</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a class="nav-cta" href="#contact">Say hi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          Georgia Tech Computer Science · Atlanta, GA
+        </p>
+        <h1 id="hero-title">
+          Hi, I’m <span class="name-hl">Diana!</span>
+          <svg class="hero-sparkle" aria-hidden="true"><use href="#sparkle"></use></svg>
+        </h1>
+        <p class="lede">
+          I love the space where <strong>people</strong>, <strong>products</strong>, and <strong>technology</strong> meet.
+          I like sitting down with users, figuring out what’s really getting in their way, and then building the thing that helps —
+          from customer discovery and Figma prototypes to Python, MCP, and React.
+        </p>
+        <p class="hero-note hand">
+          currently exploring product management, tech consulting &amp; technical sales
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See my work <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-soft" href="mailto:dtapia6@gatech.edu">Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/dianatapia777/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+        </div>
+      </div>
+
+      <figure class="pond-card" aria-labelledby="pond-caption">
+        <span class="tape tape-blush" aria-hidden="true"></span>
+        <div class="pond" id="pond">
+          <canvas id="pond-canvas" role="img" aria-label="A little illustrated pond with lily pads and koi fish that swim toward your pointer or tap." width="815" height="815"></canvas>
+        </div>
+        <figcaption id="pond-caption">
+          <span class="hand">a tiny pond to say hi — the koi follow you</span>
+          <button class="btn btn-mini" type="button" id="feed-btn">
+            <svg aria-hidden="true"><use href="#sparkle"></use></svg>
+            Sprinkle food
+          </button>
+        </figcaption>
+        <p class="sr-only" id="pond-status" aria-live="polite"></p>
+      </figure>
+
+      <ul class="stat-strip" aria-label="A few highlights">
+        <li class="stat reveal in"><span class="stat-num">28%</span><span class="stat-label">less manual R&amp;D lookup time at BMW</span></li>
+        <li class="stat reveal in"><span class="stat-num">11</span><span class="stat-label">GenAI evaluation capabilities scoped at IBM</span></li>
+        <li class="stat reveal in"><span class="stat-num">10,000+</span><span class="stat-label">scientific datasets unified via MCP</span></li>
+        <li class="stat reveal in"><span class="stat-num">5+</span><span class="stat-label">corporate partnerships secured as VP</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <p class="kicker hand">things I’ve made</p>
+        <h2 id="projects-title">Selected projects</h2>
+        <svg class="underline-doodle" aria-hidden="true"><use href="#squiggle"></use></svg>
+        <p class="section-sub">Tap any card to open the case study — the problem, my role, how I approached it, and what came out of it.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-filter="product" aria-pressed="false">Product</button>
+        <button type="button" class="chip" data-filter="engineering" aria-pressed="false">AI &amp; Engineering</button>
+        <button type="button" class="chip" data-filter="research" aria-pressed="false">Research</button>
+      </div>
+      <p class="sr-only" id="filter-status" aria-live="polite"></p>
+
+      <div class="project-grid" id="project-grid">
+        <!-- Cybershuttle -->
+        <article class="project-card tint-teal reveal in" data-cats="engineering research">
+          <div class="preview preview-image">
+            <img src="assets/cybershuttle-deck-cover.png" width="1080" height="608" alt="Project deck cover reading “Creating an MCP Host for Cybershuttle, GT OSPO, 06.20.2025”" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">Apache Software Foundation · GT OSPO</p>
+            <h3>Cybershuttle MCP Host &amp; Chatbot</h3>
+            <p>Letting researchers query datasets and launch GPU sessions in plain language.</p>
+            <ul class="tags" aria-label="Tools">
+              <li>MCP</li><li>Python</li><li>React</li><li>Ollama</li>
+            </ul>
+            <button class="card-open" type="button" data-open="cs-cybershuttle">
+              Read case study <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Marine research -->
+        <article class="project-card tint-sage reveal in" data-cats="research engineering">
+          <div class="preview preview-marine" aria-hidden="true">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+              <rect width="320" height="180" fill="#cfe3df"></rect>
+              <path d="M0 120c40-14 70 8 110-4s70-30 110-18 60 20 100 8v74H0z" fill="#a9cdc7"></path>
+              <path d="M0 140c50-10 80 10 130 0s80-22 120-12 50 14 70 8v44H0z" fill="#7fb2ab"></path>
+              <path d="M210 0c-6 22 4 38-6 58s4 34 20 42 50 6 96-6V0z" fill="#e9dcc0" stroke="#3a2618" stroke-width="1.4" stroke-dasharray="4 4"></path>
+              <ellipse cx="150" cy="82" rx="74" ry="38" fill="#f4cfc7" fill-opacity=".55" stroke="#c0675a" stroke-width="2" stroke-dasharray="6 5"></ellipse>
+              <g fill="#3a2618"><circle cx="118" cy="76" r="3.5"></circle><circle cx="140" cy="94" r="3.5"></circle><circle cx="168" cy="70" r="3.5"></circle><circle cx="182" cy="96" r="3.5"></circle><circle cx="132" cy="62" r="3.5"></circle></g>
+              <text x="24" y="40" font-family="Caveat, cursive" font-size="22" fill="#3a2618">range estimate</text>
+              <path d="M90 46c10 4 18 10 24 20" fill="none" stroke="#3a2618" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="card-meta">Georgia Tech Research · Co-Author</p>
+            <h3>Marine Species Range Estimation</h3>
+            <p>Combining scarce ocean observations with ecological text to map where species live.</p>
+            <ul class="tags" aria-label="Tools">
+              <li>PyTorch</li><li>Pandas</li><li>LE-SINR</li><li>Spatial ML</li>
+            </ul>
+            <button class="card-open" type="button" data-open="cs-marine">
+              Read case study <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 28ish -->
+        <article class="project-card tint-blush reveal" data-cats="product engineering">
+          <div class="preview preview-phone" aria-hidden="true">
+            <div class="phone">
+              <div class="phone-top"><span>Daily check-in</span><span class="streak">🔥 6</span></div>
+              <div class="cal">
+                <span></span><span class="on"></span><span class="on"></span><span></span><span class="on"></span><span class="on"></span><span class="on"></span>
+                <span class="on"></span><span class="on"></span><span></span><span class="on"></span><span class="today"></span><span></span><span></span>
+              </div>
+              <div class="phone-pill">+ add a friend</div>
+            </div>
+            <span class="doodle-note hand">streaks!</span>
+          </div>
+          <div class="card-body">
+            <p class="card-meta">Client Software Engineering · Agile</p>
+            <h3>28ish App — UI Overhaul &amp; Social Features</h3>
+            <p>Refreshing a wellness app’s check-ins and building features that bring people back.</p>
+            <ul class="tags" aria-label="Tools">
+              <li>React Native</li><li>FastAPI</li><li>PostgreSQL</li>
+            </ul>
+            <button class="card-open" type="button" data-open="cs-28ish">
+              Read case study <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- RideTogether -->
+        <article class="project-card tint-butter reveal" data-cats="product">
+          <div class="preview preview-map" aria-hidden="true">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+              <rect width="320" height="180" fill="#f8ebbd"></rect>
+              <g stroke="#e3cf8c" stroke-width="10" stroke-linecap="round"><path d="M-10 60h340"></path><path d="M-10 130h340"></path><path d="M80-10v200"></path><path d="M220-10v200"></path></g>
+              <path d="M40 150c30-10 40-50 80-60s60 20 100-10 40-50 70-50" fill="none" stroke="#3f7f7a" stroke-width="3.5" stroke-dasharray="8 7" stroke-linecap="round"></path>
+              <circle cx="40" cy="150" r="9" fill="#f4cfc7" stroke="#3a2618" stroke-width="2"></circle>
+              <g transform="translate(278 22)"><path d="M0 18c-8-10-12-14-12-20a12 12 0 0124 0c0 6-4 10-12 20z" fill="#c0675a" stroke="#3a2618" stroke-width="2"></path><circle cy="-2" r="4" fill="#fffaf1"></circle></g>
+              <rect x="120" y="70" width="58" height="26" rx="13" fill="#fffaf1" stroke="#3a2618" stroke-width="1.6"></rect>
+              <text x="149" y="88" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="11" fill="#3a2618">3 seats</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="card-meta">UX Design · Prototyping · Usability</p>
+            <h3>RideTogether — Events &amp; Carpooling</h3>
+            <p>Helping neighbors find a ride and meet up before local events.</p>
+            <ul class="tags" aria-label="Tools">
+              <li>Figma</li><li>User flows</li><li>Maze</li>
+            </ul>
+            <button class="card-open" type="button" data-open="cs-ridetogether">
+              Read case study <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- WanderSync -->
+        <article class="project-card tint-cream reveal" data-cats="product engineering">
+          <div class="preview preview-trip" aria-hidden="true">
+            <div class="ticket">
+              <p class="ticket-title">Team trip ✈</p>
+              <ul>
+                <li><span class="tick done"></span>Day 1 · museum</li>
+                <li><span class="tick done"></span>Day 2 · hike</li>
+                <li><span class="tick"></span>Day 3 · beach</li>
+              </ul>
+              <p class="ticket-split">split: <strong>$42</strong> each</p>
+            </div>
+            <div class="avatars"><span style="--c:#f4cfc7"></span><span style="--c:#c9d7b8"></span><span style="--c:#f7e3a1"></span><span style="--c:#bcd9d6"></span></div>
+          </div>
+          <div class="card-body">
+            <p class="card-meta">Full-Stack Product &amp; Technical Lead</p>
+            <h3>WanderSync — Travel &amp; Expense Planning</h3>
+            <p>Shared itineraries and expenses that stay in sync for the whole group.</p>
+            <ul class="tags" aria-label="Tools">
+              <li>System design</li><li>REST APIs</li><li>SQL</li>
+            </ul>
+            <button class="card-open" type="button" data-open="cs-wandersync">
+              Read case study <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note hand" id="empty-note" hidden="">nothing here yet — try another filter!</p>
+    </section>
+
+    <!-- ============ GUESS WHO FEATURE ============ -->
+    <section class="section feature" aria-labelledby="gw-title">
+      <div class="feature-card reveal">
+        <span class="tape tape-butter" aria-hidden="true"></span>
+        <span class="tape tape-sage tape-right" aria-hidden="true"></span>
+        <div class="feature-copy">
+          <p class="kicker hand">play break!</p>
+          <h2 id="gw-title">Guess Who Multiplayer</h2>
+          <p>
+            A real-time room game I built and deployed. Grab a room code, scan the QR on your phone, and start guessing with friends —
+            no sign-up needed, everyone’s board stays in sync live.
+          </p>
+          <ul class="tags" aria-label="Tools">
+            <li>Firebase</li><li>Firestore</li><li>Anonymous auth</li><li>HTML/CSS</li><li>Netlify</li>
+          </ul>
+          <div class="feature-actions">
+            <a class="btn btn-primary btn-bounce" href="https://guesswhojuego.netlify.app/" target="_blank" rel="noopener">
+              Try it <span aria-hidden="true">↗</span><span class="sr-only">(opens Guess Who Multiplayer in a new tab)</span>
+            </a>
+            <button class="btn btn-ghost" type="button" data-open="cs-guesswho">How I built it</button>
+          </div>
+          <svg class="feature-arrow" aria-hidden="true"><use href="#arrow-curve"></use></svg>
+          <span class="feature-arrow-note hand" aria-hidden="true">flip a few cards →</span>
+        </div>
+
+        <div class="board" role="group" aria-label="Mini board: press a card to flip it down, like in the game">
+          <div class="board-room"><span>ROOM</span><strong>K0I7</strong></div>
+          <div class="board-grid" id="board-grid"></div>
+          <p class="board-hint" id="board-hint" aria-live="polite">Who is it? Flip down the ones it isn’t.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="section-head">
+        <p class="kicker hand">where I’ve grown</p>
+        <h2 id="exp-title">Internships &amp; research</h2>
+        <svg class="underline-doodle" aria-hidden="true"><use href="#squiggle"></use></svg>
+      </div>
+
+      <div class="exp-list">
+        <!-- IBM -->
+        <article class="exp-card reveal" style="--accent:var(--teal-soft)">
+          <div class="exp-top">
+            <div class="exp-badge" aria-hidden="true">IBM</div>
+            <div>
+              <p class="card-meta">IBM · Product Management Intern</p>
+              <h3>GenAI Observability &amp; Online Deterministic Evaluations</h3>
+            </div>
+          </div>
+          <p class="exp-desc">Defining reliability and drift-detection capabilities for GenAI in IBM Instana.</p>
+          <dl class="exp-facts">
+            <div><dt>My part</dt><dd>Led customer discovery, design, and engineering alignment across 8 observability platforms.</dd></div>
+            <div class="standout"><dt><svg aria-hidden="true"><use href="#star"></use></svg>Standout</dt><dd>Scoped <strong>11</strong> deterministic pass/fail evaluation and accuracy-monitoring capabilities.</dd></div>
+          </dl>
+          <button class="exp-toggle" type="button" aria-expanded="false" aria-controls="exp-ibm">
+            <span class="exp-toggle-label">More details</span><span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="exp-more" id="exp-ibm" hidden="">
+            <p>Translated user pain points into PRDs, interactive Figma prototypes, and a quantified ROI business case. The scoped capabilities were backed by customer discovery and ROI analysis.</p>
+            <ul class="tags" aria-label="Skills"><li>Product strategy</li><li>GenAI evaluation</li><li>Figma</li><li>Customer discovery</li></ul>
+          </div>
+        </article>
+
+        <!-- BMW -->
+        <article class="exp-card reveal" style="--accent:var(--blush)">
+          <div class="exp-top">
+            <div class="exp-badge" aria-hidden="true">BMW</div>
+            <div>
+              <p class="card-meta">BMW Group · R&amp;D Intern</p>
+              <h3>AI Research Assistant &amp; Context Engineering Pipeline</h3>
+            </div>
+          </div>
+          <p class="exp-desc">An internal assistant that answers plain-English questions across scattered R&amp;D knowledge.</p>
+          <dl class="exp-facts">
+            <div><dt>My part</dt><dd>Built the automated pipeline connecting Jira tickets, Confluence docs, and enterprise REST APIs into one query workflow.</dd></div>
+            <div class="standout"><dt><svg aria-hidden="true"><use href="#star"></use></svg>Standout</dt><dd>Reduced manual R&amp;D lookup time by <strong>28%</strong>.</dd></div>
+          </dl>
+          <button class="exp-toggle" type="button" aria-expanded="false" aria-controls="exp-bmw">
+            <span class="exp-toggle-label">More details</span><span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="exp-more" id="exp-bmw" hidden="">
+            <p>Answers come with deterministic source citations, and a 6+ metric telemetry dashboard tracks how the assistant performs. I validated accuracy across 30+ structured evaluation runs.</p>
+            <ul class="tags" aria-label="Skills"><li>Python</li><li>FastAPI</li><li>MCP</li><li>N8N</li><li>Claude Cowork</li></ul>
+          </div>
+        </article>
+
+        <!-- Apache -->
+        <article class="exp-card reveal" style="--accent:var(--butter)">
+          <div class="exp-top">
+            <div class="exp-badge" aria-hidden="true">ASF</div>
+            <div>
+              <p class="card-meta">The Apache Software Foundation · GT OSPO Intern</p>
+              <h3>Cybershuttle MCP Host &amp; Client Chatbot</h3>
+            </div>
+          </div>
+          <p class="exp-desc">Connecting open-source LLMs to Apache Airavata’s research services and the Cybershuttle catalog.</p>
+          <dl class="exp-facts">
+            <div><dt>My part</dt><dd>Co-built an MCP Host, a custom MCP Server, and a React chatbot UI running models like Qwen 4B via Ollama.</dd></div>
+            <div class="standout"><dt><svg aria-hidden="true"><use href="#star"></use></svg>Standout</dt><dd>Unified siloed models, notebooks, repositories, and <strong>10,000+</strong> scientific datasets.</dd></div>
+          </dl>
+          <button class="exp-toggle" type="button" aria-expanded="false" aria-controls="exp-asf">
+            <span class="exp-toggle-label">More details</span><span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="exp-more" id="exp-asf" hidden="">
+            <p>Researchers can query datasets, launch remote GPU compute sessions, and trigger workflows in natural language. Contributions landed through forked Apache PRs and modular widget/CLI interfaces.</p>
+            <ul class="tags" aria-label="Skills"><li>Model Context Protocol</li><li>Python</li><li>React</li><li>Apache Airavata</li><li>Open source</li></ul>
+            <div class="link-row">
+              <button class="link-btn" type="button" data-lightbox="poster">View research poster</button>
+              <button class="link-btn" type="button" data-open="cs-cybershuttle">Read the case study</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- GT Research -->
+        <article class="exp-card reveal" style="--accent:var(--sage)">
+          <div class="exp-top">
+            <div class="exp-badge" aria-hidden="true">GT</div>
+            <div>
+              <p class="card-meta">Georgia Tech Research (CS 4863 / LD-SDM) · Co-Author</p>
+              <h3>Combining Observational Data &amp; Language for Marine Species Range Estimation</h3>
+            </div>
+          </div>
+          <p class="exp-desc">Extending the LE-SINR framework from land to marine ecosystems.</p>
+          <dl class="exp-facts">
+            <div><dt>My part</dt><dd>Evaluated zero-shot and few-shot range estimation from Wikipedia ecological text, processing 100,000+ records in Python (Pandas).</dd></div>
+            <div class="standout"><dt><svg aria-hidden="true"><use href="#star"></use></svg>Standout</dt><dd>Introduced marine-specific <strong>IoU</strong> validation metrics to address coastal boundary overgeneralization.</dd></div>
+          </dl>
+          <button class="exp-toggle" type="button" aria-expanded="false" aria-controls="exp-gt">
+            <span class="exp-toggle-label">More details</span><span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="exp-more" id="exp-gt" hidden="">
+            <p>The Language-Enhanced Spatial Implicit Neural Representation (LE-SINR) approach lets us estimate ranges without relying solely on scarce aquatic observation data.</p>
+            <ul class="tags" aria-label="Skills"><li>Python</li><li>PyTorch</li><li>LE-SINR / LLMs</li><li>Spatial ML</li><li>Research paper</li></ul>
+            <div class="link-row">
+              <a class="link-btn" href="assets/marine-species-range-estimation-paper.pdf" target="_blank" rel="noopener">Read paper in browser <span aria-hidden="true">↗</span><span class="sr-only">(PDF, opens in a new tab)</span></a>
+              <a class="link-btn" href="assets/marine-species-range-estimation-paper.pdf" download="Diana_Tapia_CS4863_Marine_Species_Range_Estimation_Paper.pdf">Download PDF</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="about-page reveal">
+        <div class="about-main">
+          <p class="kicker hand">a little about me</p>
+          <h2 id="about-title">Curious about people, <em>excited</em> by building</h2>
+          <p>
+            I’m studying Computer Science at <strong>Georgia Tech</strong> in Atlanta. My favorite projects start with a conversation —
+            understanding what someone needs — and end with something real they can use. That’s taken me from customer discovery and
+            ROI business cases at IBM to MCP pipelines at BMW and Apache, and research on mapping marine species.
+          </p>
+          <p>
+            Outside of class, community is a big part of who I am. I’m Vice President of Partnerships &amp; Outreach (and former Marketing Chair)
+            for the First-Generation Student Organization, where I helped secure <strong>5+ corporate partnerships</strong> and grow
+            active attendance by <strong>15–21%</strong>.
+          </p>
+          <ul class="badges" aria-label="Affiliations">
+            <li><svg aria-hidden="true"><use href="#heart"></use></svg>First-Generation Student Organization</li>
+            <li><svg aria-hidden="true"><use href="#star"></use></svg>Society of Hispanic Professional Engineers (SHPE)</li>
+            <li><svg aria-hidden="true"><use href="#sparkle"></use></svg>Management Leadership for Tomorrow (MLT CP Tech Fellow)</li>
+          </ul>
+        </div>
+
+        <div class="toolkit" aria-label="Toolkit">
+          <div class="sticky sticky-butter">
+            <h3>Product, UX &amp; advisory</h3>
+            <p>Customer discovery, PRDs &amp; iteration plans, custom product demos, ROI business cases, Figma &amp; Draw.io prototyping, Maze usability testing, KPI dashboards &amp; behavioral analytics.</p>
+          </div>
+          <div class="sticky sticky-sage">
+            <h3>AI &amp; engineering</h3>
+            <p>Python (FastAPI, Pandas, PyTorch, SQLModel), TypeScript, React, React Native, SQL (PostgreSQL), MCP, LangChain, Ollama, N8N, REST APIs, Git/GitHub, Claude Cowork, Claude Code &amp; Cursor.</p>
+          </div>
+          <div class="sticky sticky-blush">
+            <h3>Leadership</h3>
+            <p>VP of Partnerships &amp; Outreach, First-Gen Student Org. Technical lead of a 6-person team on WanderSync. Three-sprint Agile delivery with Team SANDA.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card reveal">
+        <svg class="contact-star s1" aria-hidden="true"><use href="#star"></use></svg>
+        <svg class="contact-star s2" aria-hidden="true"><use href="#sparkle"></use></svg>
+        <p class="kicker hand">let’s chat!</p>
+        <h2 id="contact-title">I’d love to hear from you</h2>
+        <p>Whether it’s a role, a project, or just a hello — my inbox is open.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:dtapia6@gatech.edu">dtapia6@gatech.edu</a>
+          <a class="btn btn-soft" href="https://www.linkedin.com/in/dianatapia777/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+          <a class="btn btn-ghost" href="tel:+16786124751">678-612-4751</a>
+          <button class="btn btn-ghost" type="button" id="copy-email" data-email="dtapia6@gatech.edu">Copy email</button>
+        </div>
+        <p class="sr-only" id="copy-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Diana Tapia · Georgia Institute of Technology · B.S. Computer Science · Atlanta, GA</p>
+    <a class="to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <!-- ============ CASE STUDY DIALOGS ============ -->
+  <dialog class="case" id="cs-cybershuttle" aria-labelledby="cs-cybershuttle-title">
+    <div class="case-inner">
+      <button class="case-close" type="button" data-close="" aria-label="Close case study">×</button>
+      <p class="card-meta">Apache Software Foundation · GT OSPO Intern</p>
+      <h2 id="cs-cybershuttle-title">Cybershuttle MCP Host &amp; Client Chatbot</h2>
+      <button class="case-figure" type="button" data-lightbox="poster" aria-label="Enlarge the Cybershuttle research poster">
+        <img src="assets/cybershuttle-poster.jpg" width="1200" height="900" alt="Cybershuttle MCP Client Project research poster with project overview, goals, MCP client and server highlights, and future work" loading="lazy">
+        <span class="hand">tap to enlarge the poster</span>
+      </button>
+      <div class="case-grid">
+        <section><h3><span class="num">1</span>Problem</h3><p>Research models, notebooks, repositories, and datasets were siloed, and reaching them meant working through Apache Airavata’s complex API workflows.</p></section>
+        <section><h3><span class="num">2</span>My role</h3><p>Co-builder on the GT Open Source Program Office team, working across the MCP Host, a custom MCP Server, and the React chatbot UI.</p></section>
+        <section><h3><span class="num">3</span>Approach</h3><p>Connected open-source LLMs (such as Qwen 4B via Ollama) to Airavata’s research-service API and the Cybershuttle catalog, with a modular widget/CLI interface. Followed open-source practices through forked Apache repositories and pull requests.</p></section>
+        <section class="outcome"><h3><span class="num">4</span>Outcome</h3><p>Researchers can query datasets, launch remote GPU compute sessions, and trigger workflows in natural language — unifying <strong>10,000+</strong> scientific datasets.</p></section>
+      </div>
+      <div class="link-row">
+        <button class="link-btn" type="button" data-lightbox="poster">View research poster</button>
+        <button class="link-btn" type="button" data-lightbox="deck">View project deck cover</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="cs-marine" aria-labelledby="cs-marine-title">
+    <div class="case-inner">
+      <button class="case-close" type="button" data-close="" aria-label="Close case study">×</button>
+      <p class="card-meta">Georgia Tech Research (CS 4863 / LD-SDM) · Co-Author</p>
+      <h2 id="cs-marine-title">Combining Observational Data &amp; Language for Marine Species Range Estimation</h2>
+      <div class="case-grid">
+        <section><h3><span class="num">1</span>Problem</h3><p>Aquatic observation data is scarce, and range estimates tend to overgeneralize along coastal boundaries.</p></section>
+        <section><h3><span class="num">2</span>My role</h3><p>Co-author of the research paper, working on data processing, evaluation, and metrics.</p></section>
+        <section><h3><span class="num">3</span>Approach</h3><p>Extended the Language-Enhanced Spatial Implicit Neural Representation (LE-SINR) framework to marine ecosystems, evaluating zero-shot and few-shot range estimation from Wikipedia ecological text. Processed 100,000+ records in Python (Pandas).</p></section>
+        <section class="outcome"><h3><span class="num">4</span>Outcome</h3><p>Introduced marine-specific validation metrics (<strong>IoU</strong>) to address coastal boundary overgeneralization.</p></section>
+      </div>
+      <ul class="tags" aria-label="Tools"><li>Python</li><li>PyTorch</li><li>LE-SINR / LLMs</li><li>Spatial ML</li></ul>
+      <div class="link-row">
+        <a class="link-btn" href="assets/marine-species-range-estimation-paper.pdf" target="_blank" rel="noopener">Read paper in browser <span aria-hidden="true">↗</span><span class="sr-only">(PDF, opens in a new tab)</span></a>
+        <a class="link-btn" href="assets/marine-species-range-estimation-paper.pdf" download="Diana_Tapia_CS4863_Marine_Species_Range_Estimation_Paper.pdf">Download PDF</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="cs-28ish" aria-labelledby="cs-28ish-title">
+    <div class="case-inner">
+      <button class="case-close" type="button" data-close="" aria-label="Close case study">×</button>
+      <p class="card-meta">Client Software Engineering · Agile Iteration Delivery</p>
+      <h2 id="cs-28ish-title">28ish App — Mobile UI Overhaul &amp; Engagement Features</h2>
+      <div class="case-grid">
+        <section><h3><span class="num">1</span>Problem</h3><p>The 28ish wellness app needed a refreshed daily check-in and cycle calendar, safer data deletion, and social features to keep people engaged.</p></section>
+        <section><h3><span class="num">2</span>My role</h3><p>Full-stack engineer on Team SANDA, delivering across three structured Agile sprints for a real client.</p></section>
+        <section><h3><span class="num">3</span>Approach</h3><p>Planned three iterations and worked end to end: React Native screens, Python/FastAPI endpoints, and PostgreSQL schema updates hosted on Render.</p></section>
+        <section class="outcome"><h3><span class="num">4</span>Outcome</h3><p>Shipped redesigned check-in and calendar UI, a 24-hour grace-period deletion &amp; restore workflow, email-based friend requests, live friend status sharing, customizable notifications, and streaks beyond 5 days.</p></section>
+      </div>
+      <ul class="tags" aria-label="Tools"><li>React Native</li><li>FastAPI</li><li>PostgreSQL</li><li>UI/UX redesign</li><li>Agile sprints</li></ul>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="cs-ridetogether" aria-labelledby="cs-ridetogether-title">
+    <div class="case-inner">
+      <button class="case-close" type="button" data-close="" aria-label="Close case study">×</button>
+      <p class="card-meta">UX Design, Prototyping &amp; Usability Testing</p>
+      <h2 id="cs-ridetogether-title">RideTogether — Community Event &amp; Carpool Platform</h2>
+      <div class="case-grid">
+        <section><h3><span class="num">1</span>Problem</h3><p>City residents want to go to local events, but getting there — and knowing anyone once you arrive — can be the hardest part.</p></section>
+        <section><h3><span class="num">2</span>My role</h3><p>Product designer: user flows, prototyping, and usability testing.</p></section>
+        <section><h3><span class="num">3</span>Approach</h3><p>Designed a platform combining event discovery with peer-to-peer carpooling, with end-to-end flows for Event Organizers, Riders, and Drivers — including driver perks and event chatrooms.</p></section>
+        <section class="outcome"><h3><span class="num">4</span>Outcome</h3><p>Validated the flows through moderated Maze usability missions, with an interactive Figma prototype you can click through.</p></section>
+      </div>
+      <ul class="tags" aria-label="Tools"><li>Figma prototyping</li><li>User flows</li><li>Maze usability testing</li><li>Product design</li></ul>
+      <div class="link-row">
+        <a class="link-btn" href="https://www.figma.com/proto/DglkfQvRpJE0bCGo5ixqbM/RideTogether?page-id=0%3A1&amp;node-id=8-142&amp;p=f&amp;viewport=-2477%2C-1042%2C0.94&amp;t=i8Vam6erU87VmLjZ-1&amp;scaling=min-zoom&amp;content-scaling-fixed&amp;starting-point-node-id=8%3A142&amp;show-proto-sidebar=1" target="_blank" rel="noopener">Interactive Figma prototype <span aria-hidden="true">↗</span></a>
+        <a class="link-btn" href="https://www.figma.com/design/DglkfQvRpJE0bCGo5ixqbM/RideTogether?node-id=0-1&amp;t=h9eaOM9x2QFO8a2H-1" target="_blank" rel="noopener">Figma design file <span aria-hidden="true">↗</span></a>
+        <a class="link-btn" href="https://t.maze.co/466677182" target="_blank" rel="noopener">Maze usability study <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="cs-wandersync" aria-labelledby="cs-wandersync-title">
+    <div class="case-inner">
+      <button class="case-close" type="button" data-close="" aria-label="Close case study">×</button>
+      <p class="card-meta">Full-Stack Product &amp; Technical Lead</p>
+      <h2 id="cs-wandersync-title">WanderSync — Collaborative Travel &amp; Expense Platform</h2>
+      <div class="case-grid">
+        <section><h3><span class="num">1</span>Problem</h3><p>Planning a group trip means juggling a shared itinerary and shared costs across many people at once.</p></section>
+        <section><h3><span class="num">2</span>My role</h3><p>Product and technical lead for a 6-person team.</p></section>
+        <section><h3><span class="num">3</span>Approach</h3><p>Mapped end-to-end user journeys and system architecture in Draw.io, then designed the relational schemas and APIs.</p></section>
+        <section class="outcome"><h3><span class="num">4</span>Outcome</h3><p>Delivered multi-user itinerary planning, real-time sync, and shared expense tracking — on schedule.</p></section>
+      </div>
+      <ul class="tags" aria-label="Tools"><li>System architecture</li><li>REST APIs</li><li>SQL</li><li>Agile delivery</li></ul>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="cs-guesswho" aria-labelledby="cs-guesswho-title">
+    <div class="case-inner">
+      <button class="case-close" type="button" data-close="" aria-label="Close case study">×</button>
+      <p class="card-meta">Interactive Web Application</p>
+      <h2 id="cs-guesswho-title">Guess Who Multiplayer — Real-Time Room Game</h2>
+      <div class="case-grid">
+        <section><h3><span class="num">1</span>Problem</h3><p>Getting a group into the same game should be instant, especially when everyone is on their own phone.</p></section>
+        <section><h3><span class="num">2</span>My role</h3><p>I built and deployed it end to end.</p></section>
+        <section><h3><span class="num">3</span>Approach</h3><p>Instant room codes, QR code mobile joining, and anonymous authentication, with Firebase/Firestore keeping game state synced in real time.</p></section>
+        <section class="outcome"><h3><span class="num">4</span>Outcome</h3><p>A live, deployed game for group play — try it yourself!</p></section>
+      </div>
+      <ul class="tags" aria-label="Tools"><li>Firebase</li><li>Firestore</li><li>HTML/CSS</li><li>Netlify</li></ul>
+      <div class="link-row">
+        <a class="btn btn-primary" href="https://guesswhojuego.netlify.app/" target="_blank" rel="noopener">Try it <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
+    <button class="case-close" type="button" data-close="" aria-label="Close image">×</button>
+    <img id="lightbox-img" alt="">
+    <a class="link-btn lightbox-full" id="lightbox-full" href="assets/cybershuttle-poster-large.jpg" target="_blank" rel="noopener">Open full resolution <span aria-hidden="true">↗</span></a>
+  </dialog>
+
+  <script src="script.js" defer=""></script>
+
+
+
+
+</body></html>
